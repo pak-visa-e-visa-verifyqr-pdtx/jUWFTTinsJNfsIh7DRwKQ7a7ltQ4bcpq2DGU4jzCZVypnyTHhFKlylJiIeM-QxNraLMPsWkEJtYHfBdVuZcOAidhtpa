@@ -415,7 +415,7 @@
         margin: 0; font-weight: 500; color: #666; font-size: 0.9rem; text-transform: uppercase;
     }
     .desktop-right-info p:not(.label):not(.labell) {
-         color: #333; font-weight: 400; font-size: 0.95rem;
+         color: #666; font-weight: 400; font-size: 0.95rem;
     }
 
     /* 3. GRID SYSTEM - Bottom Section */
